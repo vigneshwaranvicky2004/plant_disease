@@ -1,0 +1,45 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+
+# Vscode
+.vscode/
+
+# PyTorch checkpoints and model weights
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.pth.tar
+
+# Dataset and generated images
+dataset/
+results/
+uploads/
+dataset.zip
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git attributes for Git LFS will be created when you run `git lfs track` (see README below)git --version
